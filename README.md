@@ -1,6 +1,6 @@
 # eeroctl
 
-> **This is heka's maintained fork of [erikh/eero](https://github.com/erikh/eero).** It adds
+> **This is a maintained fork of [erikh/eero](https://github.com/erikh/eero).** It adds
 > fixes and features for running eeroctl from automation: the session token stays out of logs,
 > output and world-readable files; device updates take effect; DHCP reservations; a `--yes` guard
 > on destructive commands; and release binaries. See [docs/plan.md](docs/plan.md) for what and
